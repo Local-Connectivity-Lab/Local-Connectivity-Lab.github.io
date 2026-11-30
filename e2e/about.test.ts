@@ -1,4 +1,4 @@
-import { test } from '@playwright/test';
+import { expect, test } from '@playwright/test';
 import { expectH1AndTitle, expectSections, expectLinks } from './lib/lib';
 
 test.beforeEach(async ({ page }) => {
@@ -21,6 +21,7 @@ test.describe('About', () => {
                 'mission',
                 'vision',
                 'values',
+                'leadership',
                 'social'
             ]
         });
@@ -38,5 +39,17 @@ test.describe('About', () => {
                 }
             ]
         });
+    });
+
+    test('lead bio popup opens and closes', async ({ page }) => {
+        const dialog = page.locator('dialog');
+
+        // the popup needs the page's JavaScript, so wait for it to finish loading
+        await page.waitForLoadState('networkidle');
+        await page.locator('[data-test^="about-us-bio-"]').first().click();
+        await expect(dialog).toBeVisible();
+
+        await page.locator('data-test=about-us-bio-close').click();
+        await expect(dialog).toBeHidden();
     });
 });

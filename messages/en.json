@@ -97,7 +97,7 @@
     "pages.about.title": "About Us",
 
     "pages.about.lcl.header": "Local Connectivity Lab",
-    "pages.about.lcl.paragraphs.0": "The Seattle Community Network began in 2019 as a project of the Local Connectivity Lab (LCL), a 501(c)(3) registered non-profit that develops and deploys open source cellular network technologies to help people run their own community networks. LCL works in partnership with the University of Washington (UW) to share free or low-cost broadband access in higher-need areas throughout the city, making use of existing city network infrastructure such as buildings and fiber-optic cables to extend coverage to more people. Our mission is to facilitate community focused technology development and research in support of low-income, marginalized populations and groups. See our most recent <a href='https://tinyurl.com/scn-blog-2'>blog post</a> for the latest updates!",
+    "pages.about.lcl.paragraphs.0": "The Seattle Community Network began in 2019 as a project of the Local Connectivity Lab (LCL), a 501(c)(3) registered non-profit that develops and deploys open source cellular network technologies to help people run their own community networks. LCL works in partnership with the University of Washington (UW) to share free or low-cost broadband access in higher-need areas throughout the city, making use of existing city network infrastructure such as buildings and fiber-optic cables to extend coverage to more people. Our mission is to facilitate community focused technology development and research in support of low-income, marginalized populations and groups. See our <a href='https://wiki.seattlecommunitynetwork.org'>blog</a> for the latest updates!",
     "pages.about.lcl.img.src": "/pages/about-us/about-us-1.min.jpg",
     "pages.about.lcl.img.alt": "LCL",
 
@@ -121,6 +121,37 @@
     "pages.about.values.list.5": "Democratization and inclusiveness of decision processes among stakeholders",
     "pages.about.values.list.6": "Long-term sustainability of our technology deployments and community structures",
     "pages.about.values.list.7": "Equity in planning for resource allocation, programming, and contribution",
+
+    "pages.about.leadership.header": "Leadership",
+    "pages.about.leadership.bio.cta": "(bio)",
+    "pages.about.leadership.bio.close": "Close",
+    "pages.about.leadership.leads": "esther, fayth",
+    "pages.about.leadership.board.header": "Other LCL Board Members",
+    "pages.about.leadership.board.members": "spencer, kurtis, jason",
+
+    "pages.about.leadership.people.esther.name": "Esther Jang",
+    "pages.about.leadership.people.esther.role": "LCL Board Chair",
+    "pages.about.leadership.people.esther.bio": "In 2019 Esther Jang became the lead founder and Director on the Board of the 501(c)(3) nonprofit Local Connectivity Lab and its flagship digital equity project the Seattle Community Network (SCN), which builds DIY Internet infrastructure serving hundreds of users. She completed her PhD and postdoc in Computer Science at the University of Washington in October 2026, with research projects centering around DIY, community empowerment, and pedagogy combined with network and software engineering. She has helped deploy community networks around the world, and has taught technical networking at the Tribal Broadband Bootcamp (TBB) since 2021.",
+    "pages.about.leadership.people.esther.href": "",
+    "pages.about.leadership.people.esther.img.src": "/pages/about-us/esther-jang-headshot.min.jpg",
+
+    "pages.about.leadership.people.fayth.name": "Fayth Njenga",
+    "pages.about.leadership.people.fayth.role": "Program Manager",
+    "pages.about.leadership.people.fayth.bio": "Fayth Njenga is a first-generation, community-centered leader dedicated to advancing digital equity, community self-determination, and equitable access to opportunity. Through her work with Seattle Community Network (SCN), a project of Local Connectivity Lab, she champions the belief that connectivity is more than access to the internet-it is a pathway to education, economic mobility, independence, and community empowerment.\nFayth began her career in Non-Profits at the age of 19 with The Silent Task Force, a Black women-led, grassroots nonprofit serving South Seattle and Skyway. Advancing from direct service into her current role as Director of Administration, she has cultivated experience in nonprofit leadership, organizational development, resource development, and community-centered programming. Her background in grassroots advocacy provides her with a unique perspective on the systemic barriers that prevent communities from accessing essential resources, including technology.\nAt Seattle Community Network, Fayth works to strengthen the intersection of technology, social equity, and community-led development. She brings a people-centered approach to digital infrastructure, recognizing that sustainable connectivity requires not only technical innovation but also meaningful relationships, community trust, organizational capacity, and strategic investment.\nThrough community engagement, partnership development, and resource mobilization, Fayth is committed to expanding SCN's reach and strengthening its capacity to provide accessible, affordable, and community-driven connectivity solutions. Fayth envisions a future in which communities are not simply recipients of technological advancements but active architects of their own digital futures. She believes that by investing in community-owned infrastructure, fostering cross-sector collaboration, and centering the voices of those most impacted by digital inequity, we can build more connected, resilient, and self-sustaining communities for generations to come.",
+    "pages.about.leadership.people.fayth.href": "",
+    "pages.about.leadership.people.fayth.img.src": "/pages/about-us/fayth-njenga-headshot.min.jpg",
+
+    "pages.about.leadership.people.spencer.name": "Spencer Sevilla",
+    "pages.about.leadership.people.spencer.href": "https://spencersevilla.com/bio",
+    "pages.about.leadership.people.spencer.img.src": "/pages/about-us/spencer-sevilla-headshot.min.jpg",
+
+    "pages.about.leadership.people.kurtis.name": "Kurtis Heimerl",
+    "pages.about.leadership.people.kurtis.href": "https://kurti.sh",
+    "pages.about.leadership.people.kurtis.img.src": "/pages/about-us/kurtis-heimerl-headshot.min.jpg",
+
+    "pages.about.leadership.people.jason.name": "Jason Young",
+    "pages.about.leadership.people.jason.href": "https://ischool.uw.edu/people/faculty/profile/youngjc2",
+    "pages.about.leadership.people.jason.img.src": "/pages/about-us/jason-young-headshot.min.jpg",
 
     "pages.about.sm.header": "Follow us on social media!",
     "pages.about.sm.donate.href": "/donate",
