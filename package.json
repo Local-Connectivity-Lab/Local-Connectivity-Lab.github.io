@@ -27,6 +27,7 @@
         "@sveltejs/adapter-static": "^4.0.1",
         "@sveltejs/kit": "^3.4.1",
         "@sveltejs/vite-plugin-svelte": "^7.3.2",
+        "@types/node": "^26.6.11",
         "eslint": "^10.16.0",
         "eslint-plugin-svelte": "^3.24.1",
         "gh-pages": "^6.3.0",
