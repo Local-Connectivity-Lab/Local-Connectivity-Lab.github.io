@@ -29,6 +29,11 @@
             href: m["socials.bluesky.href"](),
             cta: m["socials.bluesky.cta"](),
             src: "/layout/socials/bluesky.svg"
+        },
+        {
+            href: m["socials.linkedin.href"](),
+            cta: m["socials.linkedin.cta"](),
+            src: "/layout/socials/linkedin.svg"
         }
     ];
 </script>

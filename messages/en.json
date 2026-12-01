@@ -52,6 +52,9 @@
     "socials.bluesky.cta": "Bluesky",
     "socials.bluesky.href": "https://bsky.app/profile/seattlecommunitynetwork.org",
 
+    "socials.linkedin.cta": "LinkedIn",
+    "socials.linkedin.href": "https://www.linkedin.com/company/seattle-community-network/posts/?feedView=all",
+
 
     "cookieBanner.message": "We use cookies to improve your experience.<br /> By clicking \"Accept\", you consent to the use of analytics cookies.",
     "cookieBanner.accept": "Accept",
