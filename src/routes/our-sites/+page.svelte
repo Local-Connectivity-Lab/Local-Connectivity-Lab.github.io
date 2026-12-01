@@ -1,10 +1,10 @@
 <script lang="ts">
-    import { m } from "$lib/paraglide/messages.js";
+    import { m } from "#lib/paraglide/messages.js";
 
-    import Wrapper   from "$lib/components/Wrapper.svelte";
-    import Panel     from "$lib/components/Panel.svelte";
-    import PageTitle from "$lib/components/Page-Title.svelte";
-    import Button    from "$lib/components/Button.svelte";
+    import Wrapper   from "#lib/components/Wrapper.svelte";
+    import Panel     from "#lib/components/Panel.svelte";
+    import PageTitle from "#lib/components/Page-Title.svelte";
+    import Button    from "#lib/components/Button.svelte";
 
     const detailsList = [
         m["pages.sites.details.list.0"](),

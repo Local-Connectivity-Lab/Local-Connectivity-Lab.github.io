@@ -2,16 +2,17 @@
     import { onMount } from "svelte";
     import { fly } from "svelte/transition";
 
-    import { PUBLIC_GOOGLE_ANALYTICS_ID, PUBLIC_ANALYTICS_ENABLED } from "$env/static/public";
+    import { env } from '$env/dynamic/public';
 
-    import { m } from '$lib/paraglide/messages.js';
+    import { m } from '#lib/paraglide/messages.js';
 
     import Button from "./Button.svelte";
 
     let showBanner = $state(false);
 
     // Don't initialize analytics if disabled
-    const isAnalyticsEnabled = PUBLIC_ANALYTICS_ENABLED === 'true';
+    const isAnalyticsEnabled = env.PUBLIC_ANALYTICS_ENABLED === 'true';
+    const publicGoogleAnalyticsId = env.PUBLIC_GOOGLE_ANALYTICS_ID;
 
     onMount(() => {
         if (!isAnalyticsEnabled) return;
@@ -60,7 +61,7 @@
 </script>
 
 <svelte:head>
-    {#if isAnalyticsEnabled && PUBLIC_GOOGLE_ANALYTICS_ID}
+    {#if isAnalyticsEnabled && publicGoogleAnalyticsId}
         <script>
             window.dataLayer = window.dataLayer || [];
 
@@ -78,10 +79,10 @@
             });
         </script>
 
-        <script async src={`https://www.googletagmanager.com/gtag/js?id=${PUBLIC_GOOGLE_ANALYTICS_ID}`}></script>
+        <script async src={`https://www.googletagmanager.com/gtag/js?id=${publicGoogleAnalyticsId}`}></script>
         <script>
             gtag("js", new Date());
-            gtag("config", "{PUBLIC_GOOGLE_ANALYTICS_ID}");
+            gtag("config", "{publicGoogleAnalyticsId}");
         </script>
     {/if}
 </svelte:head>

@@ -1,13 +1,13 @@
 <script lang="ts">
-    import { m } from '$lib/paraglide/messages.js';
+    import { m } from '#lib/paraglide/messages.js';
 
-    import Calendar  from '$lib/components/Calendar.svelte';
-    import Partners  from '$lib/components/Partners.svelte';
-    import Carousel  from '$lib/components/Carousel.svelte';
-    import Wrapper   from '$lib/components/Wrapper.svelte';
-    import Button    from '$lib/components/Button.svelte';
-    import Panel     from '$lib/components/Panel.svelte';
-    import PageTitle from '$lib/components/Page-Title.svelte';
+    import Calendar  from '#lib/components/Calendar.svelte';
+    import Partners  from '#lib/components/Partners.svelte';
+    import Carousel  from '#lib/components/Carousel.svelte';
+    import Wrapper   from '#lib/components/Wrapper.svelte';
+    import Button    from '#lib/components/Button.svelte';
+    import Panel     from '#lib/components/Panel.svelte';
+    import PageTitle from '#lib/components/Page-Title.svelte';
 
     const overview = [
         m['pages.home.overview.paragraphs.0'](),

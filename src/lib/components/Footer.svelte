@@ -1,7 +1,7 @@
 <script lang="ts">
-    import { PUBLIC_ANALYTICS_ENABLED } from "$env/static/public";
+    import { env } from '$env/dynamic/public';
 
-    import { m } from '$lib/paraglide/messages.js';
+    import { m } from '#lib/paraglide/messages.js';
 
     import Button from './Button.svelte';
     import Socials from './Socials.svelte';
@@ -10,7 +10,7 @@
 
     let analytics: Analytics;
 
-    const isAnalyticsEnabled = PUBLIC_ANALYTICS_ENABLED === 'true';
+    const isAnalyticsEnabled = env.PUBLIC_ANALYTICS_ENABLED === 'true';
 
     const buttons = [
         {
