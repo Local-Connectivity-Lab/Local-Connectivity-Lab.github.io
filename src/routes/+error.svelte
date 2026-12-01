@@ -1,8 +1,9 @@
 <script lang="ts">
     import { page } from '$app/state';
-    import { m }     from '$lib/paraglide/messages.js';
-    import Wrapper   from '$lib/components/Wrapper.svelte';
-    import PageTitle from '$lib/components/Page-Title.svelte';
+
+    import { m }     from '#lib/paraglide/messages.js';
+    import Wrapper   from '#lib/components/Wrapper.svelte';
+    import PageTitle from '#lib/components/Page-Title.svelte';
 
     // written out instead of programmatically to avoid blowing up tree-shaking
     const errors = {
@@ -18,7 +19,9 @@
         }
     };
 
-    const {status = 404 as 404 | 500} = page;
+    const status = $derived(
+        page.status === 404 ? 404 : 500
+    );
 </script>
 
 <PageTitle title={errors[status].title} />

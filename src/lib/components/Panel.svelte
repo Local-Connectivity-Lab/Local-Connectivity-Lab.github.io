@@ -1,11 +1,9 @@
 <script lang="ts">
     let { children, type = undefined } = $props();
 
-    let cssClass = $state("panel");
-
-    if (type === "plain") {
-        cssClass = "panel panel-plain";
-    }
+    let cssClass = $derived(
+        type === "plain" ? "panel panel-plain" : "panel"
+    );
 </script>
 
 <div class={cssClass}>

@@ -1,14 +1,10 @@
 <script lang="ts">
-    import { page } from '$app/stores';
+    import { page } from '$app/state';
 
-    import { m } from '$lib/paraglide/messages.js';
+    import { m } from '#lib/paraglide/messages.js';
 
-    let currentUrl = $state('');
     let showNav = $state(false);
-
-    page.subscribe(($page) => {
-        currentUrl = $page.url.pathname;
-    });
+    let currentUrl = $derived(page.url.pathname);
 
     const navItems = [
         {

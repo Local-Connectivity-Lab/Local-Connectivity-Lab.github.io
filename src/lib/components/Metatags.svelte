@@ -1,9 +1,9 @@
 <script lang="ts">
     import { page } from '$app/state';
 
-    import { m } from '$lib/paraglide/messages.js';
+    import { m } from '#lib/paraglide/messages.js';
 
-    import image from '$lib/assets/og-image.jpg';
+    import image from '#lib/assets/og-image.jpg';
 
     const og = {
         title : m['meta.title'](),

@@ -1,7 +1,7 @@
 <script lang="ts">
-    import { PUBLIC_ANALYTICS_ENABLED } from "$env/static/public";
+    import { PUBLIC_ANALYTICS_ENABLED } from '$app/env/public';
 
-    import { m } from '$lib/paraglide/messages.js';
+    import { m } from '#lib/paraglide/messages.js';
 
     import Button from './Button.svelte';
     import Socials from './Socials.svelte';

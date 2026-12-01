@@ -1,10 +1,10 @@
 <script lang="ts">
-    import { m } from "$lib/paraglide/messages.js";
+    import { m } from "#lib/paraglide/messages.js";
 
-    import Wrapper   from "$lib/components/Wrapper.svelte";
-    import Panel     from "$lib/components/Panel.svelte";
-    import PageTitle from "$lib/components/Page-Title.svelte";
-    import Button    from "$lib/components/Button.svelte";
+    import Wrapper   from "#lib/components/Wrapper.svelte";
+    import Panel     from "#lib/components/Panel.svelte";
+    import PageTitle from "#lib/components/Page-Title.svelte";
+    import Button    from "#lib/components/Button.svelte";
 
     const detailsList = [
         m["pages.sites.details.list.0"](),
@@ -20,6 +20,10 @@
     ];
 
     const locations = ["garfield", "franklin", "fcv", "occ", "skyway", "surge"];
+
+    // bypass paraglide typechecking
+    // someday replace paraglide for something with iteration
+    const mm = (key: string) => (m[key as keyof typeof m] as () => string)();
 </script>
 
 <PageTitle title={m["pages.sites.title"]()} />
@@ -76,30 +80,30 @@
                 {#each locations as location}
                     <div class="location">
                         <img
-                            src={m[`pages.sites.locations.locations.${location}.src`]()}
-                            alt={m[`pages.sites.locations.locations.${location}.alt`]()}
+                            src={mm(`pages.sites.locations.locations.${location}.src`)}
+                            alt={mm(`pages.sites.locations.locations.${location}.alt`)}
                         />
 
                         <div class="content">
                             <a
-                                href={m[`pages.sites.locations.locations.${location}.href`]()}
+                                href={mm(`pages.sites.locations.locations.${location}.href`)}
                                 class="header-link"
                             >
                                 <h3>
-                                    {m[`pages.sites.locations.locations.${location}.header`]()}
+                                    {mm(`pages.sites.locations.locations.${location}.header`)}
                                 </h3>
                             </a>
 
                             <p>
                                 {m["pages.sites.locations.labels.address"]()}
-                                {m[`pages.sites.locations.locations.${location}.address`]()}
+                                {mm(`pages.sites.locations.locations.${location}.address`)}
                             </p>
                             <p>
                                 {m["pages.sites.locations.labels.description"]()}
-                                {m[`pages.sites.locations.locations.${location}.description`]()}
+                                {mm(`pages.sites.locations.locations.${location}.description`)}
                                 {@html m["pages.sites.locations.suffix"]({
-                                    image: m[`pages.sites.locations.locations.${location}.image`](),
-                                    map: m[`pages.sites.locations.locations.${location}.map`](),
+                                    image: mm(`pages.sites.locations.locations.${location}.image`),
+                                    map: mm(`pages.sites.locations.locations.${location}.map`),
                                 })}
                             </p>
                         </div>

@@ -1,10 +1,10 @@
 <script lang="ts">
     import { page } from '$app/state';
-    import { m } from '$lib/paraglide/messages.js';
+    import { m } from '#lib/paraglide/messages.js';
 
-    import Button    from '$lib/components/Button.svelte';
-    import PageTitle from '$lib/components/Page-Title.svelte';
-    import Wrapper   from '$lib/components/Wrapper.svelte';
+    import Button    from '#lib/components/Button.svelte';
+    import PageTitle from '#lib/components/Page-Title.svelte';
+    import Wrapper   from '#lib/components/Wrapper.svelte';
 
     const buttons = [
         {
