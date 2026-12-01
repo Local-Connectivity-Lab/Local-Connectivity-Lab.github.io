@@ -3,6 +3,8 @@ name: Deploy SvelteKit to GitHub Pages
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
 
 permissions:
   contents: read
@@ -46,11 +48,13 @@ jobs:
 
       # Upload build output as artifact
       - uses: actions/upload-pages-artifact@v5
+        if: github.event_name == 'push'
         with:
           path: ./build # SvelteKit static output folder
 
   deploy:
     needs: build # make the build artifact available here in deploy job
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
 
     environment:
