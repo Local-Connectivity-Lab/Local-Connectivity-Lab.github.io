@@ -132,10 +132,10 @@
     "pages.about.leadership.board.header": "Other LCL Board Members",
     "pages.about.leadership.board.members": "spencer, kurtis, jason",
 
-    "pages.about.leadership.people.esther.name": "Esther Jang",
+    "pages.about.leadership.people.esther.name": "Dr. Esther Jang",
     "pages.about.leadership.people.esther.role": "LCL Board Chair",
     "pages.about.leadership.people.esther.bio": "In 2019 Esther Jang became the lead founder and Director on the Board of the 501(c)(3) nonprofit Local Connectivity Lab and its flagship digital equity project the Seattle Community Network (SCN), which builds DIY Internet infrastructure serving hundreds of users. She completed her PhD and postdoc in Computer Science at the University of Washington in October 2026, with research projects centering around DIY, community empowerment, and pedagogy combined with network and software engineering. She has helped deploy community networks around the world, and has taught technical networking at the Tribal Broadband Bootcamp (TBB) since 2021.",
-    "pages.about.leadership.people.esther.href": "",
+    "pages.about.leadership.people.esther.href": "https://estherjang.com/",
     "pages.about.leadership.people.esther.img.src": "/pages/about-us/esther-jang-headshot.min.jpg",
 
     "pages.about.leadership.people.fayth.name": "Fayth Njenga",
@@ -144,15 +144,15 @@
     "pages.about.leadership.people.fayth.href": "",
     "pages.about.leadership.people.fayth.img.src": "/pages/about-us/fayth-njenga-headshot.min.jpg",
 
-    "pages.about.leadership.people.spencer.name": "Spencer Sevilla",
+    "pages.about.leadership.people.spencer.name": "Dr. Spencer Sevilla",
     "pages.about.leadership.people.spencer.href": "https://spencersevilla.com/bio",
     "pages.about.leadership.people.spencer.img.src": "/pages/about-us/spencer-sevilla-headshot.min.jpg",
 
-    "pages.about.leadership.people.kurtis.name": "Kurtis Heimerl",
+    "pages.about.leadership.people.kurtis.name": "Dr. Kurtis Heimerl",
     "pages.about.leadership.people.kurtis.href": "https://kurti.sh",
     "pages.about.leadership.people.kurtis.img.src": "/pages/about-us/kurtis-heimerl-headshot.min.jpg",
 
-    "pages.about.leadership.people.jason.name": "Jason Young",
+    "pages.about.leadership.people.jason.name": "Dr. Jason Young",
     "pages.about.leadership.people.jason.href": "https://ischool.uw.edu/people/faculty/profile/youngjc2",
     "pages.about.leadership.people.jason.img.src": "/pages/about-us/jason-young-headshot.min.jpg",
 
