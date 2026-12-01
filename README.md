@@ -79,6 +79,7 @@ There are automated tests using Playwright.
 
 - run this the first time, to install Playwright dependencies: `npx playwright install`
 - `npm run test` to run tests
+- the test script will start a local web server
 
 
 ## Production build
