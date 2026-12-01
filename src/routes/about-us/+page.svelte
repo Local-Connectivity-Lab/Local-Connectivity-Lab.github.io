@@ -116,20 +116,23 @@
                     <div class="lead">
                         <img src={person(lead, "img.src")} alt={person(lead, "name")} loading="lazy" />
                         <h3>
-                            {#if person(lead, "href")}
-                                <a href={person(lead, "href")}>{person(lead, "name")}</a>
-                            {:else}
-                                {person(lead, "name")}
-                            {/if}
-                            {#if person(lead, "bio")}
-                                <button
-                                    class="bio-link"
-                                    onclick={() => openBio(lead)}
-                                    data-test={`about-us-bio-${lead}`}
-                                >
-                                    {m["pages.about.leadership.bio.cta"]()}
-                                </button>
-                            {/if}
+                            <!-- "(bio)" hangs off the right of the name so the name itself stays centered -->
+                            <span class="name">
+                                {#if person(lead, "href")}
+                                    <a href={person(lead, "href")}>{person(lead, "name")}</a>
+                                {:else}
+                                    {person(lead, "name")}
+                                {/if}
+                                {#if person(lead, "bio")}
+                                    <button
+                                        class="bio-link"
+                                        onclick={() => openBio(lead)}
+                                        data-test={`about-us-bio-${lead}`}
+                                    >
+                                        {m["pages.about.leadership.bio.cta"]()}
+                                    </button>
+                                {/if}
+                            </span>
                         </h3>
                         <p class="role">{person(lead, "role")}</p>
                     </div>
@@ -229,6 +232,19 @@
             margin: 0.5em 0 0;
         }
 
+        .name {
+            position: relative;
+        }
+
+        /* name links: purple like the heading, blue on hover */
+        a {
+            color: var(--color-brand-primary);
+
+            &:hover {
+                color: var(--color-link);
+            }
+        }
+
         .role {
             margin: 0.2em 0 0;
             font-style: italic;
@@ -236,10 +252,14 @@
     }
 
     .bio-link {
+        position: absolute;
+        left: 100%;
+        top: 50%;
+        transform: translateY(-50%);
         padding: 0;
         margin-left: 0.3em;
         font-size: 0.8em;
-        vertical-align: middle;
+        white-space: nowrap;
         color: var(--color-link);
         text-decoration: underline;
         background: none;
@@ -309,7 +329,7 @@
         display: flex;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 2em;
+        gap: 2em 3em;
         padding: 0;
         list-style: none;
 
@@ -320,6 +340,16 @@
             gap: 0.5em;
             width: 8em;
             text-align: center;
+            white-space: nowrap;
+        }
+
+        /* name links: purple like the headings, blue on hover */
+        a.member {
+            color: var(--color-brand-primary);
+
+            &:hover {
+                color: var(--color-link);
+            }
         }
 
         img {
