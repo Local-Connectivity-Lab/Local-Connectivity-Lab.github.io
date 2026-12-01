@@ -2,7 +2,10 @@
     import { onMount } from "svelte";
     import { fly } from "svelte/transition";
 
-    import { env } from '$env/dynamic/public';
+    import {
+        PUBLIC_ANALYTICS_ENABLED,
+        PUBLIC_GOOGLE_ANALYTICS_ID
+    } from '$app/env/public';
 
     import { m } from '#lib/paraglide/messages.js';
 
@@ -11,8 +14,8 @@
     let showBanner = $state(false);
 
     // Don't initialize analytics if disabled
-    const isAnalyticsEnabled = env.PUBLIC_ANALYTICS_ENABLED === 'true';
-    const publicGoogleAnalyticsId = env.PUBLIC_GOOGLE_ANALYTICS_ID;
+    const isAnalyticsEnabled = PUBLIC_ANALYTICS_ENABLED === 'true';
+    const publicGoogleAnalyticsId = PUBLIC_GOOGLE_ANALYTICS_ID;
 
     onMount(() => {
         if (!isAnalyticsEnabled) return;

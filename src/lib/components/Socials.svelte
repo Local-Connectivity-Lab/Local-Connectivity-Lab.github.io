@@ -3,11 +3,10 @@
 
     let { size = undefined } = $props();
 
-    let cssClass = $state("socials");
+    let cssClass = $derived(
+        size === "medium" ? "socials socials-medium" : "socials"
+    );
 
-    if (size === "medium") {
-        cssClass = "socials socials-medium";
-    }
 
     const socials = [
         {

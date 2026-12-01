@@ -8,17 +8,13 @@
         onclick = null
     } = $props();
 
-    let cssClass = $state("button");
-
-    if (type === "small") {
-        cssClass = "button button-small";
-    } else if (type === "medium") {
-        cssClass = "button button-medium";
-    } else if (type === "wide") {
-        cssClass = "button button-wide";
-    } else if (type === "donate") {
-        cssClass = "button button-donate";
-    }
+    let cssClass = $derived(
+        type === 'small' ? 'button button-small' :
+        type === 'medium' ? 'button button-medium' :
+        type === 'wide' ? 'button button-wide' :
+        type === 'donate' ? 'button button-donate' :
+        'button'
+    );
 </script>
 
 {#if href}

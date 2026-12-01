@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { env } from '$env/dynamic/public';
+    import { PUBLIC_ANALYTICS_ENABLED } from '$app/env/public';
 
     import { m } from '#lib/paraglide/messages.js';
 
@@ -10,7 +10,7 @@
 
     let analytics: Analytics;
 
-    const isAnalyticsEnabled = env.PUBLIC_ANALYTICS_ENABLED === 'true';
+    const isAnalyticsEnabled = PUBLIC_ANALYTICS_ENABLED === 'true';
 
     const buttons = [
         {
